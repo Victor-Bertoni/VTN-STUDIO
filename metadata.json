@@ -1,0 +1,8 @@
+{
+  "name": "VTN Video Studio",
+  "description": "Estúdio de criação e exportação de videoaulas em português a partir do curso HTML de Topografia Completa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
